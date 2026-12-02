@@ -26,6 +26,7 @@ moduchang-plan-guide/
 ## 함께 쓰는 스킬
 
 - `evaluator/` (moduchang-2nd-round-evaluator): 같은 평가 기준으로 채점·의견 작성
+- `mentoring-report/` (moduchang-mentoring-report): 회차별 멘토링 보고서·책임멘토 의견서
 
 ## 버전
 
