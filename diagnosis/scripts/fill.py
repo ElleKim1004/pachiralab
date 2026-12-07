@@ -55,5 +55,14 @@ for k, v in d.get("psst_adjust", {}).items():
         if rs[f"C{r}"].value == k and rs[f"B{r}"].value in ("P", "S", "T"):
             rs[f"G{r}"] = v
 
+if "pest" in d and "6.시장환경(PEST)" in wb.sheetnames:
+    w6 = wb["6.시장환경(PEST)"]
+    prow = {str(w6[f"B{r}"].value).split("\n")[0]: r for r in range(6, 10)}
+    for k, vals in d["pest"].items():
+        if k in prow:
+            for col, v in zip("CDEF", vals): w6[f"{col}{prow[k]}"] = v
+if "self" in d:
+    for no, v in d["self"].items(): ck[f"P{rows[int(no)]}"] = v
+
 wb.save(out)
 print("saved", out)
