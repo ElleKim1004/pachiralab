@@ -91,3 +91,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  # 스킬 폴더는 사이트(pachira.kr)에 배포하지 않음
+  - plan-guide
+  - evaluator
+  - mvp-growthhacking
