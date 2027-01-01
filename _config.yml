@@ -38,6 +38,7 @@ category_names:
   management-brand: "경영·브랜드"
   notice: "공지사항"
   news: "뉴스"
+  demoday: "데모데이 소식"
 
 # 인사이트 허브에 묶이는 카테고리(공지·뉴스 제외)
 insight_categories:

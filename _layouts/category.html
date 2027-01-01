@@ -3,7 +3,7 @@ layout: base
 ---
 <div class="page-head">
   <div class="wrap">
-    <p class="eyebrow">{% if page.category == 'notice' or page.category == 'news' %}PACHIRALAB{% else %}INSIGHT{% endif %}</p>
+    <p class="eyebrow">{% if page.category == 'notice' or page.category == 'news' or page.category == 'demoday' %}PACHIRALAB{% else %}INSIGHT{% endif %}</p>
     <h1>{{ page.title }}</h1>
     {%- if page.intro %}<p>{{ page.intro }}</p>{% endif %}
   </div>
